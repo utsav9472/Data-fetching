@@ -1,0 +1,101 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f6fb;
+    color: #1e293b;
+    padding: 40px 6%;
+}
+
+/* Main Container */
+#post {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* Individual Post Card */
+#post > div {
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    transition: all 0.3s ease;
+    overflow-wrap: anywhere;
+}
+
+/* Card Hover Effect */
+#post > div:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.09);
+    border-color: #93c5fd;
+}
+
+/* Paragraph Styling */
+#post > div p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    color: #64748b;
+}
+
+/* User ID and Post ID */
+#post > div p:nth-child(1),
+#post > div p:nth-child(2) {
+    display: inline-block;
+    background-color: #eff6ff;
+    color: #2563eb;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+/* Post Title */
+#post > div p:nth-child(3) {
+    color: #0f172a;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-top: 15px;
+    margin-bottom: 12px;
+    text-transform: capitalize;
+}
+
+/* Post Description */
+#post > div p:nth-child(4) {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 25px 16px;
+    }
+
+    #post {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    #post > div {
+        padding: 20px;
+    }
+}
