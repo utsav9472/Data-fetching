@@ -1,0 +1,42 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+#main {
+    height: 500px;
+    width: 500px;
+    background-color: rgb(98, 90, 107);
+    margin-left: 550px;
+    margin-top: 200px;
+    padding-top: 10px;
+    border-radius: 40px;
+}
+
+#imgcontainer {
+    height: 400px;
+    width: 450px;
+    margin: 10px;
+    padding-top: 30px;
+    background-color: beige;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 25px;
+}
+
+#img {
+    height: 300px;
+}
+
+#btn {
+    height: 50px;
+    width: 100px;
+    font-size: larger;
+    margin-left: 200px;
+    background-color: aqua;
+    border-radius: 50px;
+}
