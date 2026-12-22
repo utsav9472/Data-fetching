@@ -19,6 +19,7 @@ A simple web application that fetches and displays a random dog image whenever t
 - Converts API responses into JSON format.
 - Dynamically updates the image using JavaScript DOM manipulation.
 - Displays a new random dog image on every button click.
+- Searching user data and pagination.
 
 **API Used:** [Dog CEO API](https://dog.ceo/dog-api/)
 
