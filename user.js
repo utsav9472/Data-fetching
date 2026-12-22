@@ -35,7 +35,7 @@ async function usersfetching() {
         })
 
         let Totalpage = Math.ceil(userdata.length / Itemsperpage)
-        console.log(Totalpage)
+        pages.innerHTML = `${currentpage} / ${Totalpage}`
         prvbtn.disabled = currentpage === 1;
         nextbtn.disabled = currentpage === Totalpage || Totalpage === 1;
     }
